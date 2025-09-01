@@ -1,12 +1,14 @@
 import React from 'react'
 import Image from 'next/image'
-import Intro from '../../sections/hero-section/intro'
+import Intro from '../../sections/Intro'
+import Testimonials from '../../sections/Testimonials'
 
 function page() {
   return (
-    <div className='relative h-dvh overflow-hidden'>
+    <div >
     
       <Intro/>
+      <Testimonials/>
     </div>
   )
 }

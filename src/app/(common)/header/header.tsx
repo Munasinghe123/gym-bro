@@ -4,7 +4,7 @@ import Image from "next/image";
 
 function Header() {
   return (
-    <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-md shadow-lg">
+    <header className="absolute top-0 left-0 w-full z-50 backdrop-blur-md shadow-lg">
       <div className="mx-auto flex h-25  items-center justify-between px-2">
 
         <Link href='/'>

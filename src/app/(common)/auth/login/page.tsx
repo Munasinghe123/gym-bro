@@ -8,7 +8,7 @@ export default function AuthPage() {
   const [isLogin, setIsLogin] = useState(true);
 
   return (
-    
+
     <div className="flex items-center justify-center  relative h-dvh overflow-hidden ">
       <div className='h-15 bg-black  z-10 w-full absolute top-0'></div>
       <Image
@@ -16,9 +16,9 @@ export default function AuthPage() {
         alt="gym bro"
         fill
         className="object-cover -z-10 "
-         style={{ objectPosition: "center -20%" }}
+        style={{ objectPosition: "center -20%" }}
       />
-       <div className="absolute inset-0 bg-black/50 -z-5" /> 
+      <div className="absolute inset-0 bg-black/50 -z-5" />
       <div className="z-20 relative w-[900px] h-[500px] rounded-2xl shadow-2xl overflow-hidden flex border border-white ">
 
         <Image src="/gym.jpg" alt="Gym background" layout="fill" objectFit="cover" style={{ zIndex: -1 }}
@@ -49,18 +49,17 @@ export default function AuthPage() {
                   className="w-full px-4 py-3 placeholder-white border text-white border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none"
                 />
                 <button
-                  className="flex w-full py-3 items-center justify-center gap-2 cursor-pointer bg-red-600 text-white rounded-md hover:bg-white hover:text-red-500  transition-colors font-medium"
-                >
-                  <FontAwesomeIcon icon={faGoogle} className="w-5 h-5" />
-                  Login with google
-                </button>
-
-                <button
                   type="button"
                   className="w-full py-3 cursor-pointer bg-red-600 text-white rounded-md hover:bg-white hover:text-red-500  transition-colors font-medium"
                 >
 
                   Login
+                </button>
+                <button
+                  className="flex w-full py-3 items-center justify-center gap-2 cursor-pointer bg-red-600 text-white rounded-md hover:bg-white hover:text-red-500  transition-colors font-medium"
+                >
+                  <FontAwesomeIcon icon={faGoogle} className="w-5 h-5" />
+                  Login with google
                 </button>
               </div>
             </div>
@@ -91,17 +90,18 @@ export default function AuthPage() {
                   className="w-full px-4 py-3 placeholder-white border border-gray-300 text-white rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent outline-none"
                 />
                 <button
-                  className="flex items-center justify-center gap-2 w-full py-3 cursor-pointer bg-red-600 text-white rounded-md hover:bg-white hover:text-red-600 transition-colors font-medium"
-                >
-                  <FontAwesomeIcon icon={faGoogle} className="w-5 h-5" />
-                  Register with Google
-                </button>
-                <button
                   type="button"
                   className="w-full py-3 cursor-pointer bg-red-600 text-white rounded-md hover:bg-white hover:text-red-500  transition-colors font-medium"
                 >
                   Register
                 </button>
+                <button
+                  className="flex items-center justify-center gap-2 w-full py-3 cursor-pointer bg-red-600 text-white rounded-md hover:bg-white hover:text-red-600 transition-colors font-medium"
+                >
+                  <FontAwesomeIcon icon={faGoogle} className="w-5 h-5" />
+                  Register with Google
+                </button>
+
               </div>
             </div>
 
@@ -120,9 +120,9 @@ export default function AuthPage() {
 
           {isLogin ? (
             <div className="flex flex-col">
-              <h2 className="text-3xl font-bold mb-4 text-center">Hello Friend! </h2>
+            
               <h2 className="text-3xl font-bold mb-4 text-center">You don't have an account?</h2>
-              <p className="mb-6 text-center text-purple-100">
+              <p className="mb-6 text-center text-white">
                 Register with your personal details to use all site features
               </p>
               <button
@@ -135,7 +135,7 @@ export default function AuthPage() {
           ) : (
             <>
               <h2 className="text-3xl font-bold mb-4">Welcome Back!</h2>
-              <p className="mb-6 text-center text-purple-100">
+              <p className="mb-6 text-center text-white">
                 To keep connected with us please login with your info
               </p>
               <button
