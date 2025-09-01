@@ -1,10 +1,12 @@
-
 import React from 'react'
+import Image from 'next/image'
+import Intro from '../../sections/hero-section/intro'
 
 function page() {
   return (
-    <div>
-      <h1 className='text-red-400'>Landing page</h1>
+    <div className='relative h-dvh overflow-hidden'>
+    
+      <Intro/>
     </div>
   )
 }

@@ -1,63 +1,52 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 function Header() {
   return (
-    <header className="fixed top-0 left-0 w-full z-50  backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
+    <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-md shadow-lg">
+      <div className="mx-auto flex h-25  items-center justify-between px-2">
 
-        <Link href="/" className="text-xl font-bold text-blue-600 hover:text-blue-800 transition">
-          Logo
+        <Link href='/'>
+          <Image
+            src='/logo.png'
+            alt="Gym background"
+            width={100}
+            height={10}
+            className="rounded-2xl"
+          />
         </Link>
 
 
-        <nav className="hidden lg:flex space-x-8 text-gray-700 font-medium">
-          <Link href="/home" className="hover:text-blue-600 transition">
-            Home
-          </Link>
-          <Link href="/about" className="hover:text-blue-600 transition">
-            About
-          </Link>
-          <Link href="/contact" className="hover:text-blue-600 transition">
-            Contact
-          </Link>
+        {/* Navigation */}
+        <nav className="hidden lg:flex space-x-10 text-gray-200 font-bold uppercase tracking-wider">
+          <Link href="/home" className="hover:text-red-600 transition-all">Home</Link>
+          <Link href="/about" className="hover:text-red-600 transition-all">About</Link>
+          <Link href="/contact" className="hover:text-red-600 transition-all">Contact</Link>
         </nav>
 
-
-        <div className="hidden lg:flex space-x-4">
+        {/* Buttons */}
+        <div className="hidden lg:flex space-x-6">
           <Link
             href="/auth/login"
             className="
-              relative inline-flex items-center justify-center overflow-hidden
-              rounded-3xl px-6 py-2 font-semibold text-white
-              bg-blue-500 shadow-md transition-colors
-              before:content-[''] before:absolute before:inset-0
-              before:bg-white hover:text-blue-500 hover: border border-blue-500 before:-translate-x-full
-              before:transition-transform before:duration-500
-              hover:before:translate-x-0
-            "
-          >
-            <span className="relative z-10">Login</span>
-          </Link>
-
-          <Link
-            href="/auth/register"
-            className="
-              relative inline-flex items-center justify-center overflow-hidden
-              rounded-3xl px-6 py-2 font-semibold
-              border border-blue-500 text-blue-500
+              relative inline-flex items-center justify-center overflow-hidden uppercase
+              rounded-2xl px-6 py-2 font-semibold
+              border border-red-500 text-red-500
               shadow-md transition-colors
               hover:text-white
               before:content-[''] before:absolute before:inset-0
-              before:bg-blue-500 before:-translate-x-full
+              before:bg-red-500 before:-translate-x-full
               before:transition-transform before:duration-500
               hover:before:translate-x-0
             "
           >
-            <span className="relative z-10">Register</span>
+            <span className="relative z-10">Get stared now !</span>
           </Link>
 
+
         </div>
+
       </div>
     </header>
   );
