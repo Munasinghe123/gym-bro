@@ -4,7 +4,7 @@ import Image from "next/image";
 
 function Header() {
   return (
-    <header className="absolute top-0 left-0 w-full z-50 backdrop-blur-md shadow-lg">
+    <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-md shadow-lg">
       <div className="mx-auto flex h-25  items-center justify-between px-2">
 
         <Link href='/'>
@@ -41,7 +41,7 @@ function Header() {
               hover:before:translate-x-0
             "
           >
-            <span className="relative z-10">Get stared now !</span>
+            <span className="relative z-10">Get stared now</span>
           </Link>
 
 

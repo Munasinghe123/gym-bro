@@ -10,7 +10,7 @@ export default function AuthPage() {
   return (
 
     <div className="flex items-center justify-center  relative h-dvh overflow-hidden ">
-      <div className='h-15 bg-black  z-10 w-full absolute top-0'></div>
+      <div className='h-20 bg-black  z-10 w-full absolute top-0'></div>
       <Image
         src="/gymbro.jpg"
         alt="gym bro"
